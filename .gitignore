@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.lnk
+settings.json
+activity*.jsonl
+.env*
+# The owner's documents and notes, wherever they are kept
+Buddy Knowledge/
+Buddy notes.md
+# Buddy's own data, in case someone copies it here
+usage.json
+voices/
+Buddy.zip*
+.vscode/
+.idea/
